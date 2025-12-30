@@ -1,0 +1,48 @@
+# SwiftLint Configuration for MNEMOSYS iOS
+
+# Rules to enable
+opt_in_rules:
+  - explicit_init
+  - explicit_type_interface
+  - file_header
+  - let_var_whitespace
+  - operator_usage_whitespace
+  - sorted_imports
+
+# Disabled rules
+disabled_rules:
+  - trailing_whitespace
+
+# Rule configurations
+line_length:
+  warning: 120
+  error: 200
+  ignores_function_declarations: true
+  ignores_comments: true
+  ignores_urls: true
+
+file_length:
+  warning: 500
+  error: 1000
+
+function_body_length:
+  warning: 50
+  error: 100
+
+type_body_length:
+  warning: 300
+  error: 500
+
+# Paths to exclude
+excluded:
+  - Pods
+  - .build
+  - DerivedData
+  - fastlane
+
+# File header template
+# file_header:
+#   required_pattern: |
+#                     \/\/
+#                     \/\/ MNEMOSYS
+#                     \/\/
