@@ -1,0 +1,12 @@
+# Appfile for MNEMOSYS iOS App
+
+# Your Apple ID
+# apple_id ENV["APPLE_ID"]
+
+# Your Team ID
+# team_id ENV["TEAM_ID"]
+
+# App Bundle Identifier
+# app_identifier "com.example.mnemosys"
+
+# Uncomment and configure these values when setting up signing
